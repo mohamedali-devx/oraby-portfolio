@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Youssef Oraby | Graphic Designer</title>
+    <meta name="description" content="Youssef Oraby - Graphic Designer passionate about creating visually appealing designs and branding solutions." />
+    <meta name="keywords" content="Youssef Oraby, Graphic Designer, UI/UX Designer, Branding, Illustration, Video Editing" />
+    <meta name="author" content="Youssef Oraby" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- ===== Header / Navigation ===== -->
+    <header>
+    <nav class="container">
+        <h1 class="logo">Youssef Oraby</h1>
+        <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    </header>
+    <script>
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav-links");
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("active");
+        toggle.classList.toggle("active");
+    });
+    document.querySelectorAll(".nav-links a").forEach(link => {
+        link.addEventListener("click", () => {
+        nav.classList.remove("active");
+        toggle.classList.remove("active");
+        });
+    });
+    </script>
+    <!-- ===== Hero Section ===== -->
+    <section class="hero">
+    <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h2>
+                Creative <span>Visual</span> Designer
+            </h2>
+            <p>
+                I craft bold brands, stunning visuals, and powerful digital experiences that make people stop & feel.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View Work</a>
+                <a href="#contact" class="btn-outline">Hire Me</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="Images/Oraby4.png" alt="Designer" />
+        </div>
+    </section>
+    
+    <section class="about" id="about">
+        <!-- Background Video -->
+        <video autoplay muted loop playsinline class="about-video">
+            <source src="Videos/_fyp _gym _edit _cinematic _foryou(MP4).mp4" type="video/mp4">
+        </video>
+        <!-- Overlay -->
+        <div class="about-overlay"></div>
+        <!-- Content -->
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>
+                I'm Youssef Oraby, a passionate graphic designer who transforms ideas into powerful visual experiences.
+                I specialize in branding, visual identity, and video editing, helping brands stand out in a crowded digital world.
+            </p>
+            <p>
+                My goal is simple — create designs that not only look good, but feel right.
+            </p>
+            <a href="#contact" class="btn">Let's Work Together</a>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="Images/Branding1.png" alt="">
+                <div class="project-overlay">
+                    <h3>Brand Identity</h3>
+                    <p>Logo & Branding Design</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="Images/Drawings1.png" alt="">
+                <div class="project-overlay">
+                    <h3>Drawing</h3>
+                    <p>Conceptual Art</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="Images/VideoEdit2.png" alt="">
+                <div class="project-overlay">
+                    <h3>Video Editing</h3>
+                    <p>Motion Graphics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">Let's Connect</h2>
+
+        <p class="contact-text">
+            Have a project in mind or want to collaborate?  
+            Reach out to me directly on Instagram.
+        </p>
+
+        <a href="https://www.instagram.com/ussuforaby/" target="_blank" class="insta-btn">
+            <i class="fab fa-instagram"></i> Message Me
+        </a>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Youssef Oraby</p>
+    </footer>
+</body>
